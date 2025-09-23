@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.qa-li {
+  @apply flex items-center border-2 border-gray-300 rounded-lg mb-4 p-2 text-2xl cursor-pointer hover:bg-gray-100;
+}
+
+.qa-btn {
+  @apply bg-amber-600 text-white px-4 py-2 rounded hover:bg-amber-700;
+}

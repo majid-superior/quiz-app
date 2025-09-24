@@ -1,9 +1,21 @@
 @import "tailwindcss";
 
 .qa-li {
-  @apply flex items-center border-2 border-gray-300 rounded-lg mb-4 p-2 text-2xl cursor-pointer hover:bg-gray-100;
+  @apply flex items-center border-2 border-gray-300 rounded-lg mb-2 xl:mb-4 p-1 xl:p-2 xl:text-2xl cursor-pointer;
 }
 
 .qa-btn {
-  @apply bg-amber-600 text-white px-4 py-2 rounded hover:bg-amber-700;
+  @apply bg-blue-600 text-white py-2 xl:p-3 rounded hover:bg-blue-700;
+}
+
+.qa-index {
+  @apply flex mt-6 xl:mt-10;
+}
+
+.qa-correct {
+  @apply bg-green-300 border-green-500;
+}
+
+.qa-wrong {
+  @apply bg-red-300 border-red-500;
 }
